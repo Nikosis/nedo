@@ -1,14 +1,19 @@
 base_config: ../../config.yaml
 sequence: ../../../nedo-examples/franka
 material:
-  density: 0.4
-  tri_ke: 25.0
-  tri_ka: 40.0
-  friction: 0.8
-  cloth_friction: 0.3
+  density: 0.25
+  tri_ke: 18.0
+  tri_ka: 35.0
+  edge_ke: 0.0016
+  friction: 0.65
+  cloth_friction: 0.45
 physics:
-  body_contact_radius: 0.008
-  cloth_contact_stiffness: 300.0
+  damping_rate: 6.0
+  body_contact_radius: 0.01
+  body_contact_stiffness: 650.0
+  cloth_contact_radius: 0.003
+  cloth_contact_stiffness: 150.0
+  friction_eps: 0.02
 solver:
   iterations: 5
   query_radius: 0.007
