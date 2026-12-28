@@ -5,6 +5,7 @@ solver:
   dat: false
   # Opt in for long-lived training detectors. Capture costs time and reserves GPU memory.
   train_query_graph: false
+  filter_rings: 1
   vt_buffer_size: 256
   ee_buffer_size: 512
   reuse_contacts: false
