@@ -1,10 +1,16 @@
+<div align="center">
+
 # Neural Deformable Optimizer
 
-Jingyu Zhou\*, Chenyang Zhou\*, Junjie Cao†, Miles Macklin, Anka He Chen†
+[Jingyu Zhou](https://zhoujingyu.com)<sup>1\*</sup>, [Chenyang Zhou](https://baiixin.github.io)<sup>1\*</sup>, [Junjie Cao](https://jjcao.github.io)<sup>1†</sup>, [Miles Macklin](https://blog.mmacklin.com)<sup>2</sup>, [Anka He Chen](https://ankachan.github.io)<sup>2†</sup>
 
-\* Equal contribution † Corresponding authors
+<sup>1</sup>Dalian University of Technology &emsp; <sup>2</sup>NVIDIA
 
-[Project Page](https://zhoujingyu.com/nedo/) | [Paper](https://zhoujingyu.com/nedo.pdf) | [X (Twitter)](https://x.com/AnkaHeChen/status/2129458926328639587) | [Video (YouTube)](https://www.youtube.com/watch?v=L8yE6wU7ZVw) | [Video (BiliBili)](https://www.bilibili.com/video/BV1CiCwzBE62)
+<sup>*</sup>Equal contribution &emsp; <sup>†</sup>Corresponding authors
+
+[Project Page](https://zhoujingyu.com/nedo/) | [Paper](https://zhoujingyu.com/nedo.pdf) | [X Post](https://x.com/AnkaHeChen/status/2129458926328639587) | [Video (YouTube)](https://www.youtube.com/watch?v=L8yE6wU7ZVw) | [Video (BiliBili)](https://www.bilibili.com/video/BV1CiCwzBE62)
+
+</div>
 
 ![teaser of neural deformable optimizer](./assets/teaser.jpg)
 
@@ -35,7 +41,7 @@ python -m pip install pyvista imageio-ffmpeg
 
 ### Pretrained Checkpoint
 
-The pretrained checkpoint (`checkpoints/2026-12-05.pt`) was trained fully self-supervised for 500,000 steps on 15 single-layer garments and 56 human motion sequences, taking ~~98 minutes~~ **48 minutes and 47 seconds** on a single NVIDIA RTX 4090. Additional checkpoints will be released in the future.
+The pretrained checkpoint (`checkpoints/2026-12-05.pt`) was trained fully self-supervised for 500,000 steps on 15 single-layer garments and 56 human motion sequences, taking ~~98 minutes~~ **48 minutes and 47 seconds** on a single NVIDIA RTX 4090.
 
 ### Examples
 
@@ -205,16 +211,20 @@ Thanks to the authors of the projects above.
 
 ## License
 
-NeDO is licensed under [Apache License 2.0](LICENSE).
+Copyright 2026 Jingyu Zhou, Chenyang Zhou, Junjie Cao, Miles Macklin, Anka He Chen
+
+Neural Deformable Optimizer (NeDO) is licensed under the [Apache License 2.0](LICENSE).
 
 ## Citation
 
 ```bibtex
-@article{zhou2026nedo,
-  title={Neural Deformable Optimizer},
-  author={Zhou, Jingyu and Zhou, Chenyang and Cao, Junjie and Macklin, Miles and Chen, Anka He},
-  journal={arXiv preprint arXiv:2612.31513},
-  year={2026},
-  url={https://arxiv.org/abs/2612.31513},
+@misc{zhou2026nedo,
+  title         = {Neural Deformable Optimizer},
+  author        = {Zhou, Jingyu and Zhou, Chenyang and Cao, Junjie and Macklin, Miles and Chen, Anka He},
+  year          = {2026},
+  eprint        = {2612.31513},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.GR},
+  url           = {https://arxiv.org/abs/2612.31513}
 }
 ```
