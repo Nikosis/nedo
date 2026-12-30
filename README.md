@@ -211,7 +211,7 @@ Thanks to the authors of the projects above.
 
 ## License
 
-Copyright 2026 Jingyu Zhou, Chenyang Zhou, Junjie Cao, Miles Macklin, Anka He Chen
+Copyright 2026 Jingyu Zhou, Chenyang Zhou, Anka He Chen
 
 Neural Deformable Optimizer (NeDO) is licensed under the [Apache License 2.0](LICENSE).
 
